@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.8",
-  "apkUrl": "https://github.com/vla425/my-playlist/releases/download/v1.0.8/app-release.apk",
+  "versionCode": 10,
+  "versionName": "1.0.10",
+  "apkUrl": "https://github.com/vla425/my-playlist/releases/download/v1.0.10/app-release._v1.0.10.apk",
   "changelog": "1. Исправлена навигация в настройках по кнопке ОК.\n2. Добавлен горизонтальный 5-дневный прогноз погоды.\n3. Обновлен неоновый стиль сплеша."
 }
