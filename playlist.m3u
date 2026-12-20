@@ -39,7 +39,7 @@ https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R02_OTT_RENTV_URAL_SUR/variant.
 #EXTGRP:Местные Сургут
 #EXTVLCOPT:http-user-agent=SmartTV
 https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R01_OTT_ZVEZDA_SUR/variant.m3u8
-#EXTINF:-1 tvg-id="405" tvg-name="Звезда HD" tvg-logo="https://iptvx.one/picons/zvezda.png" group-title="Местные Сургут", Звезда HD
+#EXTINF:-1 tvg-id="405" tvg-name="Звезда HD" tvg-logo="http://epg.it999.ru/img2/405.png" group-title="Местные Сургут", Звезда HD
 #EXTGRP:Местные Сургут
 https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
 #EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-id="4661" tvg-name="Звезда плюс" tvg-logo="http://epg.it999.ru/img2/4661.png" group-title="Местные Сургут", Звезда плюс
@@ -49,7 +49,7 @@ http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
 #EXTGRP:Местные Сургут
 #EXTVLCOPT:http-user-agent=SmartTV
 https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_DOMASHNY_SUR/variant.m3u8
-#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-id="piatnica-pl2" channelId="16" tvg-name="Пятница! (+2)" tvg-logo="https://app.playlistbox.com/icon/1pBwDQkeR5089Zq2qNo2yrY7KNbnjLzG.png" group-title="Местные Сургут", Пятница! (+2)
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-id="piatnica-pl2" channelId="16" tvg-name="Пятница! (+2)" tvg-logo="http://epg.it999.ru/img2/1003.png" group-title="Местные Сургут", Пятница! (+2)
 #EXTGRP:Местные Сургут
 #EXTVLCOPT:http-user-agent=SmartTV
 https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R01_OTT_FRIDAY_SUR/variant.m3u8
@@ -61,7 +61,7 @@ http://flutv2.tele-plus.ru/TNT_/video.m3u8?token=EnsyadEb8
 #EXTGRP:Местные Сургут
 #EXTVLCOPT:http-user-agent=SmartTV
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4_2/variant.m3u8
-#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-id="Че (+2)" channelId="21" tvg-name="Че (+2)" tvg-logo="https://app.playlistbox.com/icon/YgKnX27GlDPdkZGEYjxV6AOrqyjw9z1W.png" group-title="Местные Сургут", Че (+2)
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-id="Че (+2)" channelId="21" tvg-name="Че (+2)" tvg-logo="https://iptvx.one/picons/che.png" group-title="Местные Сургут", Че (+2)
 #EXTGRP:Местные Сургут
 #EXTVLCOPT:http-user-agent=SmartTV
 http://zabava-htlive.cdn.ngenix.net/hls/CH_CHE_2/variant.m3u8
