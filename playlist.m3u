@@ -105,7 +105,7 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_2/variant.m3u8
 #EXTGRP:Местные Сургут
 #EXTVLCOPT:http-user-agent=SmartTV
 https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_UGRA_URAL_SUR/variant.m3u8
-#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-id="7982" channelId="28" tvg-name="Ю (+2)" tvg-logo="http://epg.it999.ru/img2/7982.png" group-title="Местные Сургут", Ю (+2)
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-id="7982" channelId="28" tvg-name="Ю (+2)" tvg-logo="https://iptvx.one/picons/you.png" group-title="Местные Сургут", Ю (+2)
 #EXTGRP:Местные Сургут
 #EXTVLCOPT:http-user-agent=SmartTV
 https://zabava-htlive.cdn.ngenix.net/hls/CH_U_2/variant.m3u8
