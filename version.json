@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "1.0.35",
-  "apkUrl": "https://github.com/vla425/my-playlist/releases/download/v1.0.35/NeonTV-1.0.35-debug.apk",
+  "versionCode": 71,
+  "versionName": "1.0.71",
+  "apkUrl": "https://github.com/vla425/my-playlist/releases/download/v1.0.71/NeonTV-1.0.71-debug.apk",
   "changelog": "1. Исправлена навигация в настройках по кнопке ОК.\n2. Добавлен горизонтальный 5-дневный прогноз погоды.\n3. Обновлен неоновый стиль сплеша."
 }
